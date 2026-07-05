@@ -1,0 +1,41 @@
+Order_ID,Customer,City,Category,Product,Quantity,Price,Revenue,Payment_Mode,Rating
+1001,Rahul,Pune,Electronics,Wireless Mouse,2,750,1500,UPI,4.5
+1002,Priya,Mumbai,Books,Python Basics,1,650,650,Card,5
+1003,Amit,Delhi,Electronics,Keyboard,1,1200,1200,Cash,4
+1004,Neha,,Clothing,T-Shirt,3,500,1500,UPI,4
+1005,Rohan,Bangalore,Groceries,Rice Bag,2,900,1800,Card,
+1006,Sneha,Pune,Electronics,Headphones,1,2500,2500,UPI,5
+1007,Karan,Hyderabad,Books,Data Science Book,2,850,1700,Cash,4.5
+1008,Anjali,Mumbai,Clothing,Jeans,1,1800,1800,Card,3.5
+1009,Vikas,Delhi,Groceries,Cooking Oil,4,250,1000,UPI,4
+1010,Meera,Chennai,Electronics,Monitor,1,8500,8500,Card,5
+1011,Arjun,Pune,Books,AI Handbook,1,1200,1200,Cash,4
+1012,Pooja,,Electronics,Laptop Stand,2,950,1900,UPI,
+1013,Rahul,Mumbai,Groceries,Sugar,5,60,300,Cash,3.5
+1014,Priya,Bangalore,Clothing,Jacket,1,2500,2500,Card,5
+1015,Amit,Delhi,Electronics,USB Cable,3,250,750,UPI,4
+1016,Neha,Pune,Books,Machine Learning,1,1400,1400,Card,4.5
+1017,Rohan,Hyderabad,Groceries,Wheat Flour,2,700,1400,Cash,4
+1018,Sneha,Mumbai,Electronics,Smart Watch,1,4500,4500,UPI,5
+1019,Karan,Delhi,Clothing,Shoes,1,3200,3200,Card,
+1020,Anjali,Bangalore,Books,SQL Guide,2,900,1800,Cash,4
+1021,Vikas,Chennai,Groceries,Tea Powder,3,350,1050,UPI,4.5
+1022,Meera,Pune,Electronics,Webcam,2,1800,3600,Card,5
+1023,Arjun,,Clothing,Cap,2,450,900,Cash,3
+1024,Pooja,Mumbai,Groceries,Biscuits,6,80,480,UPI,4
+1025,Rahul,Bangalore,Electronics,External HDD,1,5200,5200,Card,5
+1026,Priya,Delhi,Books,Statistics,1,950,950,Cash,
+1027,Amit,Pune,Electronics,Router,1,2200,2200,UPI,4
+1028,Neha,Hyderabad,Groceries,Milk Pack,8,60,480,Card,3.5
+1029,Rohan,Mumbai,Clothing,Hoodie,1,2100,2100,Cash,4
+1030,Sneha,Chennai,Electronics,SSD,2,3500,7000,UPI,5
+1031,Karan,Pune,Books,Deep Learning,1,1800,1800,Card,4.5
+1032,Anjali,Delhi,Groceries,Pulses,3,400,1200,Cash,4
+1033,Vikas,Bangalore,Electronics,Power Bank,2,1400,2800,UPI,
+1034,Meera,Mumbai,Clothing,Dress,1,2700,2700,Card,5
+1035,Arjun,Pune,Books,NumPy Guide,2,700,1400,Cash,4
+1036,Pooja,Hyderabad,Electronics,Bluetooth Speaker,1,3000,3000,UPI,4.5
+1037,Rahul,Delhi,Groceries,Coffee,2,450,900,Card,4
+1038,Priya,,Clothing,Skirt,1,1500,1500,Cash,3.5
+1039,Amit,Chennai,Electronics,Tablet,1,18000,18000,UPI,5
+1040,Neha,Bangalore,Books,Pandas Guide,2,850,1700,Card,4
